@@ -1,0 +1,43 @@
+# Environments
+venv/
+.venv/
+env/
+ENV/
+.env
+.envrc
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Flask stuff
+instance/
+.webassets-cache
+
+# Logs
+*.log
+
+# VS Code temporary files
+tempCodeRunnerFile.py
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
